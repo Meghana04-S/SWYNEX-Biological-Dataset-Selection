@@ -37,49 +37,48 @@ Only 4 healthy controls, so results are exploratory.
 ## Reference
 NCBI GEO, accession GSE135485. 
 
-Task 2: Gene Expression Analysis
 
-Objective
+---
 
-To perform differential gene expression analysis using the selected NCBI GEO dataset GSE135485 and identify significantly upregulated and downregulated genes in endometriosis samples.
+## Task 2: Gene Expression Analysis
 
-Dataset Information
+### Dataset
+- GEO Accession: GSE135485
+- Organism: Homo sapiens
+- Technology: RNA-seq
+- Total samples: 58
 
-- Dataset ID: GSE135485
-- Source: NCBI Gene Expression Omnibus (GEO)
-- Study: Gene expression in endometrial samples from women with and without endometriosis.
-- Sample count: 58
+### Analysis Performed
+1. Loaded and processed gene expression data using Python.
+2. Identified statistically significant genes.
+3. Classified genes into upregulated and downregulated groups.
+4. Generated a Volcano Plot for visualization.
+5. Exported results into CSV files.
 
-Tools and Technologies
+### Statistical Results
 
+| Category | Number of genes |
+|---|---:|
+| Significant genes | 128 |
+| Upregulated genes | 98 |
+| Downregulated genes | 30 |
+
+### Tools Used
 - Python
-- Google Colab
 - Pandas
+- Numpy
 - Matplotlib
+- Google Colab
+- Excel
 - GitHub
 
-Analysis Performed
+### Output Files
+- GSE135485_Volcano_Plot.png
+- GSE135485_significant_genes.csv
+- GSE135485_upregulated_genes.csv
+- GSE135485_downregulated_genes.csv
+- GSE135485_statistical_summary.csv
+- SWYNEX_Task2_GSE135485_Analysis.ipynb
 
-1. Loaded and explored the gene expression dataset.
-2. Performed differential gene expression analysis.
-3. Identified significantly differentially expressed genes.
-4. Filtered upregulated and downregulated genes using adjusted p-value and log2 fold-change criteria.
-5. Generated a volcano plot to visualize gene expression changes.
-
-Filtering Criteria
-
-- Adjusted p-value (padj) < 0.05
-- Upregulated genes: log2FoldChange > 1
-- Downregulated genes: log2FoldChange < -1
-
-Output Files
-
-- "SWYNEX_Task2_GSE135485_Analysis.ipynb" – Python analysis notebook
-- "GSE135485_Volcano_Plot.png" – Volcano plot visualization
-- "GSE135485_significant_genes.csv" – Significant genes
-- "GSE135485_upregulated_genes.csv" – Upregulated genes
-- "GSE135485_downregulated_genes.csv" – Downregulated genes
-
-Outcome
-
-Completed gene expression data analysis and generated visual and tabular outputs to identify significant gene expression changes associated with endometriosis.
+### Conclusion
+The analysis identified 128 significant genes, including 98 upregulated and 30 downregulated genes. These findings provide an overview of gene expression differences associated with endometriosis and may help identify candidate genes for further investigation.
